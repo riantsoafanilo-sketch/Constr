@@ -1,0 +1,52 @@
+Algorithme maison
+variable a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,q,r,s,t,u: reel
+Début
+    afficher('Nombre de briques :')
+    lire(a)
+    afficher('prix unitaire de brique:')
+    lire(b)
+    c<-a*b
+    afficher('total briques:')
+    afficher(c)
+    afficher('nombre de fer:')
+    lire(d)
+    afficher('prix unitaire de fer:')
+    lire(e)
+    f<-e*d
+    afficher('total fer:')
+    afficher(f)
+    afficher('nombre de ciment :')
+    lire(g)
+    afficher('prix unitaire de ciment :')
+    lire(h)
+    i<-g*h
+    afficher('total ciment:')
+    afficher(i)
+    afficher('nombre de sac de sable:')
+    lire(j)
+    afficher('prix unitaire de sac:')
+    lire(k)
+    l<-j*k
+    afficher('total sable:')
+    afficher(l)
+    afficher('roches, cailloux, malons:')
+    lire(m)
+    afficher('prix unitaire:')
+    lire(n)
+    o<-n*m
+    afficher('total roches:')
+    afficher(o)
+    afficher('prix du m2:')
+    lire(q)
+    afficher('total terrain:')
+    lire(r)
+    afficher('surface:')
+    lire(s)
+    afficher('étage:')
+    lire(t)
+    u<-o+l+i+f+c+s*q
+    afficher('Grand total:')
+    afficher(u)
+    afficher('Il faut bien se préparer.')
+	
+Fin
